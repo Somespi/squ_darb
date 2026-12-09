@@ -2699,6 +2699,23 @@
       "campus sundial"
     ]
   },
+"student_guidance_center": {
+    "name_display": "مركز الإرشاد الطلابي",
+    "genre": "building",
+    "lat": 23.588547,
+    "lon": 58.164508,
+    "search_keywords": [
+      "مركز الإرشاد الطلابي",
+      "مركز الإرشاد",
+      "الإرشاد الطلابي",
+      "مركز التوجيه والإرشاد",
+      "مركز الإرشاد الجامعي",
+      "student guidance center",
+      "student counseling center",
+      "student support center",
+      "guidance center"
+    ]
+},
   "main_library": {
     "name_display": "المكتبة الرئيسية",
     "genre": "building",
